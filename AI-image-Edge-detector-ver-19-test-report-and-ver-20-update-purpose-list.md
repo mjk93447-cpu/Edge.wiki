@@ -1,4 +1,4 @@
-ver 19 test report and update purpose list
+AI image Edge detector ver 19 test report and ver 20 update purpose list
 
 1. auto optimization 기능에서 precise 모드보다 시간이 5배정도 더 걸리더라도 훨씬 더 완벽한 결과를 얻을 수 있는 perfect모드를 추가하고자 한다. 파라메터 간격을 점수 최적화에 중요한 파라메터의 중요성을 판단하여 각각 중요도에 따라 2~10배씩 촘촘하게 탐색하도록 세팅하고, 같은 score함수에서 더 높은 성과, 더 높은 점수를 낼 수 있는 추가적인 ai 최신 고효율 학습전략을 적용하라. 충분한 시간을 갖고 생각하고 충분한 최신 논문 등 문헌 조사를 통해서 최선을 결과를 얻을 수 있도록 코드를 수정해라. score 함수 및 다른 코드에는 영향을 주지 않고 perfect모드만 추가기능을 개발해라. 
 
